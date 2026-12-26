@@ -64,5 +64,5 @@ I am an undergraduate Informatics student at **SATU University** (Member of BINU
 ---
 
 ### 📫 Connect With Me
-- 💼 LinkedIn: [linkedin.com/in/m-azmi2007](https://www.linkedin.com/in/m-azmi2007)
+- inℹ️ LinkedIn: [linkedin.com/in/m-azmi2007](https://www.linkedin.com/in/m-azmi2007)
 - 💻 GitHub: [github.com/azmi2007](https://github.com/azmi2007)
