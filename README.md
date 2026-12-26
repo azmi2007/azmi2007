@@ -22,8 +22,7 @@ I am an undergraduate Informatics student at **SATU University** (Member of BINU
 
 - 🔬 **Digital Psychology:** Exploring AI-mediated emotional self-disclosure, chatbot validation, parasocial dynamics, and youth psychological well-being (aligned with SDG Target 3.4).
 - 🤝 **HCI & HCAI:** Designing and evaluating human-AI interfaces through mixed-methods research, trust analysis, and cognitive load perspectives.
-- 🛡️ **Applied Foundations:** Backing research with practical software engineering, data analysis, and Cybersecurity Governance, Risk, and Compliance (GRC).
-- ✍️ **Current Focus:** Preparing research manuscripts (including **ICCSCI 2027**) and refining academic drafts toward Scopus-indexed standards.
+- 🛡️ **Applied Foundations:** Backing research with practical software engineering and data analysis.
 
 ---
 
