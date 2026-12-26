@@ -1,6 +1,6 @@
 <div align="center">
   <h1>👋 Hi, I'm M. Azmi</h1>
-  <p><strong>Informatics Student (Binusian 29) @ SATU University</strong> · <strong>Founder of Sumur Sinuwuk Research Lab</strong></p>
+  <p><strong>Computer Science Student (Binusian 29) @SATU University</strong> · <strong>Founder of Sumur Sinuwuk Research Lab</strong></p>
   <p>
     Focusing on <strong>Digital Psychology</strong>, <strong>Human-Computer Interaction (HCI)</strong>, and <strong>Human-Computer AI Interaction (HCAI)</strong>
   </p>
