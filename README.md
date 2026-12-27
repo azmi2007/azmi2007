@@ -18,7 +18,7 @@
 ---
 
 ### 🧠 About Me
-I am an undergraduate Informatics student at **SATU University** (Member of BINUS Higher Education) and founder of **Sumur Sinuwuk Research Lab**, an independent solo research lab dedicated to understanding how people interact with digital systems and AI.
+I am an undergraduate Computer Science student at **SATU University** (Member of BINUS Higher Education) and founder of **Sumur Sinuwuk Research Lab**, an independent solo research lab dedicated to understanding how people interact with digital systems and AI.
 
 - 🔬 **Digital Psychology:** Exploring AI-mediated emotional self-disclosure, chatbot validation, parasocial dynamics, and youth psychological well-being (aligned with SDG Target 3.4).
 - 🤝 **HCI & HCAI:** Designing and evaluating human-AI interfaces through mixed-methods research, trust analysis, and cognitive load perspectives.
