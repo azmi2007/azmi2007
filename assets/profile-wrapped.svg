@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">M. Azmi — Profile Wrapped 2026</title>
+  <desc id="desc">A bright, editorial year-in-review banner with abstract shapes, research and software themes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123d35"/>
+      <stop offset="0.52" stop-color="#087e68"/>
+      <stop offset="1" stop-color="#b5f46a"/>
+    </linearGradient>
+    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c6ff72"/>
+      <stop offset="1" stop-color="#30d5a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
+  <circle cx="1010" cy="150" r="142" fill="#d5ff81" opacity=".95"/>
+  <circle cx="1010" cy="150" r="104" fill="#173f38"/>
+  <circle cx="1010" cy="150" r="68" fill="url(#disk)"/>
+  <circle cx="1010" cy="150" r="15" fill="#173f38"/>
+  <path d="M878 280c70-82 155 79 267-4" fill="none" stroke="#f9a86b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M913 68c58 23 91-25 151 0" fill="none" stroke="#ff7867" stroke-width="14" stroke-linecap="round"/>
+  <path d="M83 253c42-34 74 28 118-6s77 25 120-7" fill="none" stroke="#c6ff72" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+  <text x="82" y="76" fill="#d2ff88" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">A YEAR OF IDEAS &amp; BUILDS</text>
+  <text x="78" y="159" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">AZMI WRAPPED</text>
+  <text x="84" y="207" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="500">Research, people, and software — all in the mix.</text>
+  <rect x="84" y="286" width="140" height="38" rx="19" fill="#f9a86b"/>
+  <text x="106" y="312" fill="#173f38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="2">2026 EDITION</text>
+</svg>
