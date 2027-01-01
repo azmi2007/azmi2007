@@ -29,40 +29,47 @@ My work brings together **Digital Psychology**, **HCI**, and **HCAI**. I'm espec
 
 ## ✦ Projects in rotation
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3>01 · <a href="https://github.com/azmi2007/pekalongan-heritage">Pekalongan Heritage</a></h3>
-      <p>A web programming project featuring Bootstrap, JavaScript/DOM, PHP authentication, and MySQL CRUD.</p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>01 &nbsp; / &nbsp; WEB EXPERIENCE</strong></sub></p>
+      <h3><a href="https://github.com/azmi2007/pekalongan-heritage">Pekalongan Heritage ↗</a></h3>
+      <p>A local heritage experience built around a responsive interface, secure sign-in, and practical content management.</p>
       <p><img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>02 · <a href="https://github.com/azmi2007/Camply-CONNECT">CAMPLY</a></h3>
-      <p>A university digital ecosystem for careers, events, mentorship, networking, reporting, and role-based administration. <a href="https://camply-blue.vercel.app">Visit the live site ↗</a></p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>02 &nbsp; / &nbsp; CAMPUS PLATFORM</strong></sub></p>
+      <h3><a href="https://github.com/azmi2007/Camply-CONNECT">CAMPLY ↗</a></h3>
+      <p>A university digital ecosystem for careers, events, mentorship, networking, reporting, and role-based administration.</p>
+      <p><a href="https://camply-blue.vercel.app"><strong>Explore the live experience →</strong></a></p>
       <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>03 · <a href="https://github.com/azmi2007/DesaBaca">DesaBaca</a></h3>
-      <p>A hybrid village library platform for digital books, catalog search, physical borrowing, fines, and role-based dashboards.</p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>03 &nbsp; / &nbsp; COMMUNITY &amp; LEARNING</strong></sub></p>
+      <h3><a href="https://github.com/azmi2007/DesaBaca">DesaBaca ↗</a></h3>
+      <p>A hybrid village library connecting digital books, catalog search, physical borrowing, fines, and role-based dashboards.</p>
       <p><img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>04 · <a href="https://github.com/azmi2007/simit2026-research-summary">SIMIT 2026 Research</a></h3>
-      <p>A mixed-methods study of generative AI chatbot interactions and youth well-being, with OLS, reliability, diagnostics, and effect sizes.</p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>04 &nbsp; / &nbsp; RESEARCH &amp; INSIGHT</strong></sub></p>
+      <h3><a href="https://github.com/azmi2007/simit2026-research-summary">SIMIT 2026 Research ↗</a></h3>
+      <p>A mixed-methods study of generative AI chatbot interactions and youth well-being, combining statistical analysis with human context.</p>
       <p><img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R" /> <img src="https://img.shields.io/badge/Statistics-174f46?style=flat-square&logoColor=white" alt="Statistics" /></p>
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>05 · <a href="https://aracurhat.web.id">Ara Curhat</a></h3>
-      <p>Frontend for an emotional self-disclosure and support platform.</p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>05 &nbsp; / &nbsp; HUMAN-CENTERED DESIGN</strong></sub></p>
+      <h3><a href="https://aracurhat.web.id">Ara Curhat ↗</a></h3>
+      <p>A gentle digital space for emotional self-disclosure and support, designed around the experience of being heard.</p>
       <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>06 · <a href="https://github.com/azmi2007/cafe-management-system">Cafe Management System</a></h3>
-      <p>A desktop management system for cafe operations and inventory workflows.</p>
+    <td width="50%" valign="top" bgcolor="#f3f8f5">
+      <p><sub><strong>06 &nbsp; / &nbsp; DESKTOP SOFTWARE</strong></sub></p>
+      <h3><a href="https://github.com/azmi2007/cafe-management-system">Cafe Management System ↗</a></h3>
+      <p>A desktop tool that brings cafe operations and inventory workflows into one practical management system.</p>
       <p><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/JavaFX-5382A1?style=flat-square&logo=java&logoColor=white" alt="JavaFX" /></p>
     </td>
   </tr>
