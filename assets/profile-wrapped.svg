@@ -1,28 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">M. Azmi — Profile Wrapped 2026</title>
-  <desc id="desc">A bright, editorial year-in-review banner with abstract shapes, research and software themes.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Azmi Wrapped — ideas, research, and software</title>
+  <desc id="desc">An editorial portfolio banner with an animated orbit, research-inspired rings, and a deep teal and lime palette.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#123d35"/>
-      <stop offset="0.52" stop-color="#087e68"/>
-      <stop offset="1" stop-color="#b5f46a"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c32" />
+      <stop offset="0.58" stop-color="#155c55" />
+      <stop offset="1" stop-color="#267c68" />
     </linearGradient>
-    <linearGradient id="disk" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#c6ff72"/>
-      <stop offset="1" stop-color="#30d5a0"/>
+    <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e1ff9b" />
+      <stop offset="1" stop-color="#70e0ae" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d9ff8c" stop-opacity="0" />
+      <stop offset="0.5" stop-color="#d9ff8c" stop-opacity=".7" />
+      <stop offset="1" stop-color="#d9ff8c" stop-opacity="0" />
+      <animate attributeName="x1" values="-1;1;-1" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="0;2;0" dur="9s" repeatCount="indefinite" />
     </linearGradient>
   </defs>
-  <rect width="1200" height="360" rx="34" fill="url(#bg)"/>
-  <circle cx="1010" cy="150" r="142" fill="#d5ff81" opacity=".95"/>
-  <circle cx="1010" cy="150" r="104" fill="#173f38"/>
-  <circle cx="1010" cy="150" r="68" fill="url(#disk)"/>
-  <circle cx="1010" cy="150" r="15" fill="#173f38"/>
-  <path d="M878 280c70-82 155 79 267-4" fill="none" stroke="#f9a86b" stroke-width="18" stroke-linecap="round"/>
-  <path d="M913 68c58 23 91-25 151 0" fill="none" stroke="#ff7867" stroke-width="14" stroke-linecap="round"/>
-  <path d="M83 253c42-34 74 28 118-6s77 25 120-7" fill="none" stroke="#c6ff72" stroke-width="8" stroke-linecap="round" opacity=".85"/>
-  <text x="82" y="76" fill="#d2ff88" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="5">A YEAR OF IDEAS &amp; BUILDS</text>
-  <text x="78" y="159" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">AZMI WRAPPED</text>
-  <text x="84" y="207" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="500">Research, people, and software — all in the mix.</text>
-  <rect x="84" y="286" width="140" height="38" rx="19" fill="#f9a86b"/>
-  <text x="106" y="312" fill="#173f38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="800" letter-spacing="2">2026 EDITION</text>
+  <rect width="1200" height="380" rx="32" fill="url(#background)" />
+  <path d="M0 315c210-78 332 70 555 2s382-47 645 17v46H0z" fill="#0c252c" opacity=".26" />
+  <rect x="1" y="1" width="1198" height="378" rx="31" fill="none" stroke="url(#glow)" stroke-width="2" />
+  <circle cx="974" cy="182" r="133" fill="#d9ff8c" opacity=".08" />
+  <circle cx="974" cy="182" r="105" fill="none" stroke="#d9ff8c" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="3 9" />
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 974 182" to="360 974 182" dur="32s" repeatCount="indefinite" />
+    <circle cx="974" cy="182" r="119" fill="none" stroke="#d9ff8c" stroke-width="2" stroke-dasharray="38 710" stroke-linecap="round" />
+    <circle cx="1092" cy="182" r="6" fill="#f5a67b" />
+  </g>
+  <circle cx="974" cy="182" r="82" fill="#102f34" stroke="#d9ff8c" stroke-width="2" />
+  <circle cx="974" cy="182" r="59" fill="url(#orb)">
+    <animate attributeName="r" values="57;61;57" dur="5s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="974" cy="182" r="17" fill="#17463f" />
+  <circle cx="974" cy="182" r="7" fill="#eaffb2" />
+  <path d="M83 281c36-29 69 22 107-5s68 20 105-5" fill="none" stroke="#d9ff8c" stroke-width="5" stroke-linecap="round" opacity=".76" />
+  <circle cx="1104" cy="74" r="5" fill="#f5a67b">
+    <animate attributeName="opacity" values=".35;1;.35" dur="3.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="84" y="70" fill="#d9ff8c" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="5">A YEAR OF IDEAS &amp; BUILDS</text>
+  <text x="78" y="159" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="70" font-weight="800" letter-spacing="-2">AZMI WRAPPED</text>
+  <text x="84" y="207" fill="#d9e8e2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="500">Research, people &amp; software — all in the mix.</text>
+  <rect x="84" y="249" width="168" height="39" rx="19.5" fill="#d9ff8c" />
+  <text x="104" y="274" fill="#173f38" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="800" letter-spacing="2">2026 · PORTFOLIO</text>
+  <text x="84" y="337" fill="#b7d5ca" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="600" letter-spacing="2">DIGITAL PSYCHOLOGY  /  HCI  /  HUMAN-CENTERED AI</text>
 </svg>
